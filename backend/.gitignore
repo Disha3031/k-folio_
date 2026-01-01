@@ -3,9 +3,14 @@ node_modules/
 
 # Environment variables
 .env
+backend/.env
+frontend/.env
 
 # Build output
 dist/
+backend/dist/
+frontend/dist/
+frontend/build/
 
 # Logs
 logs/
