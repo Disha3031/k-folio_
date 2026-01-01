@@ -1,9 +1,12 @@
-import { connectDB } from './config/db';
 import dotenv from 'dotenv';
-dotenv.config();
+dotenv.config(); // ✅ MUST BE FIRST
+console.log("ENV CHECK:", process.env.MONGODB_URI);
+
 import app from './app';
+import { connectDB } from './config/db';
 
 const PORT = process.env.PORT || 3000;
+
 connectDB();
 
 app.listen(PORT, () => {
